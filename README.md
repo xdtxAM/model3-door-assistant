@@ -1,23 +1,26 @@
 # 特斯拉车门助手
 
-用 iPhone 在车辆附近通过蓝牙开门、调节空调和管理充电，无需登录特斯拉账号。适用于 **iOS 17.0 及以上**。
+用 iPhone 在车辆附近通过蓝牙开门、调节空调和管理充电，无需登录特斯拉账号。适用于 **iOS 17.0 及以上**，iOS 26 支持原生 Liquid Glass。
 
-**[下载 0.5.7 IPA（未签名）](https://github.com/xdtxAM/model3-door-assistant/raw/refs/heads/main/Model3Door-0.5.7-unsigned.ipa)**
+**[下载 0.5.15 IPA（未签名）](https://github.com/xdtxAM/model3-door-assistant/raw/refs/heads/main/Model3Door-0.5.15-unsigned.ipa)**
 
 ## 界面预览
 
-| 车辆 | 温控 | 充电 |
-| :---: | :---: | :---: |
-| <img src="screenshots/vehicle.png" alt="车辆页，含车锁、前后备箱和四个车门按钮" width="220"> | <img src="screenshots/climate.png" alt="温控页，含主副驾温度和座椅控制" width="220"> | <img src="screenshots/charging.png" alt="充电页，含电量、充电上限和电流设置" width="220"> |
+| 车辆 | 温控 |
+| :---: | :---: |
+| <img src="screenshots/vehicle.png" alt="车辆页，含车图、车锁、前后备箱、四门和车窗按钮" width="240"> | <img src="screenshots/climate.png" alt="温控页，含全车温度滑杆、分区温度入口和座椅选档" width="240"> |
+| **充电** | **更多** |
+| <img src="screenshots/charging.png" alt="充电页，含电量、充电上限和电流设置" width="240"> | <img src="screenshots/more.png" alt="更多页，包含找车、车辆详情、钥匙配对和蓝牙日志" width="240"> |
 
-*截图使用示例车况。*
+*界面预览使用示例车况。*
 
 ## 主要功能
 
-- **车辆**：释放四门门闩、上锁和解锁、打开前后备箱，或通过闪灯和鸣笛找车。
-- **温控**：分别调节主驾和副驾温度，控制空调、除霜、座椅和方向盘加热。
-- **充电**：查看电量和续航，开始或停止充电，调节上限和交流电流。
-- **快捷入口**：支持苹果快捷指令和长按 App 图标。主屏幕和负一屏小组件可以自选车门、前备箱和后备箱按钮。
+- **车辆**：释放四门门闩、上锁和解锁、打开前后备箱、车窗开缝通风和关闭。
+- **温控**：用滑杆调节全车温度，也可在分区页分别设置主驾和副驾。长按座椅可直接选档。
+- **充电**：查看电量与续航，开始或停止充电，调节充电上限和交流电流。
+- **更多**：找车、闪灯和鸣笛。车辆详情支持手动读取胎压。
+- **快捷入口**：支持苹果快捷指令和长按 App 图标。中号桌面小组件可自选六个车辆操作。
 
 ## 安装与配对
 
